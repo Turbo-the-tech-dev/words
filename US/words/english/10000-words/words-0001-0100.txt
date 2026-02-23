@@ -1,0 +1,102 @@
+# English Words 1-100 | Most Common
+# Format: word|part_of_speech|definition|example
+
+the|article|used to specify a noun|The book is on the table.
+be|verb|exist or occur|I want to be happy.
+to|preposition|expressing direction|I went to the store.
+of|preposition|expressing relationship|The color of the sky.
+and|conjunction|in addition to|You and I are friends.
+a|article|one; any|I need a pen.
+in|preposition|expressing location|She is in the room.
+that|conjunction|introducing a clause|I know that you're right.
+have|verb|possess or own|I have a car.
+I|pronoun|the speaker|I am learning.
+it|pronoun|referring to a thing|It is raining.
+for|preposition|indicating purpose|This is for you.
+not|adverb|expressing negation|I do not know.
+on|preposition|physically in contact with|The book is on the table.
+with|preposition|accompanied by|I went with her.
+he|pronoun|referring to a male|He is tall.
+as|conjunction|to the same degree|She is as smart as him.
+you|pronoun|the person addressed|You are kind.
+do|verb|perform an action|Do your homework.
+at|preposition|expressing location|Meet me at noon.
+this|pronoun|used to identify something|This is my house.
+but|conjunction|introducing contrast|I tried but failed.
+his|pronoun|belonging to him|This is his book.
+by|preposition|indicating agent|Written by Shakespeare.
+from|preposition|indicating origin|I am from Canada.
+they|pronoun|referring to people|They are coming.
+we|pronoun|the speaker and others|We are ready.
+say|verb|express in words|Say hello.
+her|pronoun|belonging to her|Her name is Mary.
+she|pronoun|referring to a female|She is smart.
+or|conjunction|introducing alternative|Tea or coffee?
+an|article|used before vowel sounds|An apple a day.
+will|auxiliary|expressing future|I will go tomorrow.
+my|pronoun|belonging to me|My name is John.
+one|number|the number 1|One plus one equals two.
+all|adjective|the whole of|All students passed.
+would|auxiliary|conditional mood|I would go if I could.
+there|adverb|in that place|Put it there.
+their|pronoun|belonging to them|Their house is big.
+what|pronoun|asking for information|What is your name?
+so|adverb|to such a extent|I am so tired.
+up|adverb|to a higher position|Look up.
+out|adverb|away from inside|Go out.
+if|conjunction|introducing condition|If it rains, stay home.
+about|preposition|concerning|Tell me about it.
+who|pronoun|asking about person|Who are you?
+get|verb|obtain or receive|Get the book.
+which|pronoun|asking for selection|Which one do you want?
+go|verb|move or travel|I go to school.
+me|pronoun|object form of I|Give me the book.
+when|adverb|at what time|When are you coming?
+make|verb|create or produce|Make dinner.
+can|auxiliary|expressing ability|I can swim.
+like|preposition|similar to|She looks like her mother.
+time|noun|the indefinite continued progress|Time flies.
+no|adverb|expressing negation|No, I don't.
+just|adverb|only; merely|I just arrived.
+him|pronoun|object form of he|I saw him.
+know|verb|be aware of|I know the answer.
+take|verb|lay hold of|Take my hand.
+people|noun|human beings|People are kind.
+into|preposition|expressing movement|Walk into the room.
+year|noun|12 months period|A year has 365 days.
+your|pronoun|belonging to you|Your book is here.
+good|adjective|of high quality|Good morning.
+could|auxiliary|past of can|I could swim when young.
+them|pronoun|object form of they|I gave them money.
+see|verb|perceive with eyes|I see a bird.
+other|adjective|different from|The other option.
+than|conjunction|introducing comparison|Better than before.
+then|adverb|at that time|See you then.
+now|adverb|at the present time|Do it now.
+look|verb|direct one's gaze|Look at me.
+only|adverb|and no one else|Only you can help.
+come|verb|move toward speaker|Come here.
+its|pronoun|belonging to it|The dog wagged its tail.
+over|preposition|above; across|The plane flew over.
+think|verb|use one's mind|I think therefore I am.
+also|adverb|in addition|I also want to go.
+back|adverb|to the original place|Go back home.
+after|preposition|later than|After dinner.
+use|verb|employ for a purpose|Use a pen.
+two|number|the number 2|Two plus two.
+how|adverb|in what way|How are you?
+our|pronoun|belonging to us|Our house.
+work|noun|activity involving effort|I go to work.
+first|adjective|before all others|First place.
+well|adverb|in a good manner|She sings well.
+way|noun|a method or style|This is the way.
+even|adverb|used for emphasis|Even I know that.
+new|adjective|not existing before|A new car.
+want|verb|desire to have|I want water.
+because|conjunction|for the reason that|Because I said so.
+any|adjective|one or some|Any book will do.
+these|pronoun|plural of this|These are mine.
+give|verb|freely transfer possession|Give me your hand.
+day|noun|24 hour period|Have a nice day.
+most|adverb|to the greatest extent|Most people agree.
+us|pronoun|object form of we|Join us.
